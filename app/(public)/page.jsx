@@ -1,9 +1,22 @@
+
 "use client";
 
 import Link from "next/link";
 import "@/styles/Home.css";
 
 const Home = () => {
+
+  /* =====================================================
+     NEW YELAHANKA LOCATION
+  ===================================================== */
+
+  const newAddress =
+    "Shed NO.4, Shop 3, Beside Gentech Crop Solutions, Yelahanka Division Office Road, Yelahanka New Town, Bengaluru, Karnataka 560064, India";
+
+  const locationUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+    newAddress
+  )}`;
+
   /* =====================================================
      PRODUCT CATEGORIES
   ===================================================== */
@@ -138,6 +151,7 @@ const Home = () => {
         <div className="hero-container">
 
           <div className="hero-content">
+
             <p className="hero-tagline">
               PRECISION YOU CAN TRUST
             </p>
@@ -158,6 +172,7 @@ const Home = () => {
             </p>
 
             <div className="hero-buttons">
+
               <Link
                 href="/products"
                 className="primary-btn"
@@ -171,15 +186,19 @@ const Home = () => {
               >
                 Request a Quote
               </Link>
+
             </div>
+
           </div>
 
           <div className="hero-image-wrapper">
+
             <img
               src="https://res.cloudinary.com/hehl57yx/image/upload/v1790498288/weighing-balance/media/gzqvrltvlbkby8zozk85.png"
               alt="Precision laboratory balances and weighing instruments from Weighing Balance Bangalore"
               className="hero-product-image"
             />
+
           </div>
 
         </div>
@@ -190,6 +209,7 @@ const Home = () => {
       ===================================================== */}
 
       <section className="benefits-section">
+
         <div className="benefits-container">
 
           <div className="benefit-item">
@@ -198,13 +218,8 @@ const Home = () => {
             </div>
 
             <div>
-              <h3>
-                High Accuracy
-              </h3>
-
-              <p>
-                Reliable Results
-              </p>
+              <h3>High Accuracy</h3>
+              <p>Reliable Results</p>
             </div>
           </div>
 
@@ -214,13 +229,8 @@ const Home = () => {
             </div>
 
             <div>
-              <h3>
-                Wide Product Range
-              </h3>
-
-              <p>
-                For Every Need
-              </p>
+              <h3>Wide Product Range</h3>
+              <p>For Every Need</p>
             </div>
           </div>
 
@@ -230,13 +240,8 @@ const Home = () => {
             </div>
 
             <div>
-              <h3>
-                Advanced Technology
-              </h3>
-
-              <p>
-                For Performance
-              </p>
+              <h3>Advanced Technology</h3>
+              <p>For Performance</p>
             </div>
           </div>
 
@@ -246,13 +251,8 @@ const Home = () => {
             </div>
 
             <div>
-              <h3>
-                Certified Quality
-              </h3>
-
-              <p>
-                Built to Last
-              </p>
+              <h3>Certified Quality</h3>
+              <p>Built to Last</p>
             </div>
           </div>
 
@@ -262,13 +262,8 @@ const Home = () => {
             </div>
 
             <div>
-              <h3>
-                Expert Support
-              </h3>
-
-              <p>
-                Always With You
-              </p>
+              <h3>Expert Support</h3>
+              <p>Always With You</p>
             </div>
           </div>
 
@@ -282,42 +277,46 @@ const Home = () => {
       <section className="categories-section">
 
         <div className="section-heading">
-          <p>
-            OUR RANGE
-          </p>
 
-          <h2>
-            Our Product Categories
-          </h2>
+          <p>OUR RANGE</p>
+
+          <h2>Our Product Categories</h2>
 
           <span></span>
+
         </div>
 
         <div className="categories-grid">
 
           {categories.map((category) => (
+
             <Link
               href={category.link}
               className="category-card"
               key={category.name}
             >
+
               <div className="category-image-box">
+
                 <img
                   src={category.image}
                   alt={`${category.name} - Weighing Balance Bangalore`}
                 />
+
               </div>
 
               <div className="category-card-content">
-                <h3>
-                  {category.name}
-                </h3>
+
+                <h3>{category.name}</h3>
 
                 <span>
                   View Products <b>→</b>
                 </span>
+
               </div>
+
             </Link>
+
           ))}
 
         </div>
@@ -330,53 +329,59 @@ const Home = () => {
       <section className="featured-section">
 
         <div className="section-heading">
-          <p>
-            PRECISION INSTRUMENTS
-          </p>
 
-          <h2>
-            Featured Products
-          </h2>
+          <p>PRECISION INSTRUMENTS</p>
+
+          <h2>Featured Products</h2>
 
           <span></span>
+
         </div>
 
         <div className="featured-grid">
 
           {featuredProducts.map((product) => (
+
             <Link
               href={product.link}
               className="featured-card"
               key={product.name}
             >
+
               <div className="featured-image-box">
+
                 <img
                   src={product.image}
                   alt={`${product.name} - Precision weighing instrument`}
                 />
+
               </div>
 
               <div className="featured-content">
-                <h3>
-                  {product.name}
-                </h3>
+
+                <h3>{product.name}</h3>
 
                 <span>
                   View Details <b>→</b>
                 </span>
+
               </div>
+
             </Link>
+
           ))}
 
         </div>
 
         <div className="view-all-container">
+
           <Link
             href="/products"
             className="view-all-btn"
           >
             View All Products →
           </Link>
+
         </div>
 
       </section>
@@ -393,9 +398,7 @@ const Home = () => {
             WEIGHING SOLUTIONS FOR
           </p>
 
-          <h2>
-            Every Industry
-          </h2>
+          <h2>Every Industry</h2>
 
           <p>
             Our precision instruments are designed to deliver accurate and
@@ -404,25 +407,17 @@ const Home = () => {
           </p>
 
           <ul>
-            <li>
-              Pharmaceutical & Research
-            </li>
 
-            <li>
-              Laboratories & Educational Institutions
-            </li>
+            <li>Pharmaceutical & Research</li>
 
-            <li>
-              Food & Beverage Industry
-            </li>
+            <li>Laboratories & Educational Institutions</li>
 
-            <li>
-              Chemical & Process Industry
-            </li>
+            <li>Food & Beverage Industry</li>
 
-            <li>
-              Industrial & Manufacturing Applications
-            </li>
+            <li>Chemical & Process Industry</li>
+
+            <li>Industrial & Manufacturing Applications</li>
+
           </ul>
 
           <Link
@@ -437,26 +432,30 @@ const Home = () => {
         <div className="applications-grid">
 
           {applications.map((application) => (
+
             <Link
               href="/applications"
               className="application-card"
               key={application.name}
             >
+
               <img
                 src={application.image}
                 alt={`${application.name} weighing solutions`}
               />
 
               <div className="application-overlay">
-                <h3>
-                  {application.name}
-                </h3>
+
+                <h3>{application.name}</h3>
 
                 <span>
                   Explore Solutions →
                 </span>
+
               </div>
+
             </Link>
+
           ))}
 
         </div>
@@ -472,6 +471,7 @@ const Home = () => {
         <div className="seo-content">
 
           <div>
+
             <p className="seo-small-heading">
               WEIGHING BALANCE BANGALORE
             </p>
@@ -479,6 +479,7 @@ const Home = () => {
             <h2>
               Trusted Precision Weighing and Laboratory Balance Solutions
             </h2>
+
           </div>
 
           <div className="seo-text">
@@ -524,9 +525,7 @@ const Home = () => {
 
           <div className="footer-column footer-about">
 
-            <h3>
-              ABOUT US
-            </h3>
+            <h3>ABOUT US</h3>
 
             <div className="footer-red-line"></div>
 
@@ -550,39 +549,23 @@ const Home = () => {
 
           <div className="footer-column">
 
-            <h3>
-              QUICK LINKS
-            </h3>
+            <h3>QUICK LINKS</h3>
 
             <div className="footer-red-line"></div>
 
-            <Link href="/">
-              Home
-            </Link>
+            <Link href="/">Home</Link>
 
-            <Link href="/about">
-              About Us
-            </Link>
+            <Link href="/about">About Us</Link>
 
-            <Link href="/products">
-              Products
-            </Link>
+            <Link href="/products">Products</Link>
 
-            <Link href="/applications">
-              Applications
-            </Link>
+            <Link href="/applications">Applications</Link>
 
-            <Link href="/services">
-              Services
-            </Link>
+            <Link href="/services">Services</Link>
 
-            <Link href="/blog">
-              Blog
-            </Link>
+            <Link href="/blog">Blog</Link>
 
-            <Link href="/contact">
-              Contact Us
-            </Link>
+            <Link href="/contact">Contact Us</Link>
 
           </div>
 
@@ -590,9 +573,7 @@ const Home = () => {
 
           <div className="footer-column">
 
-            <h3>
-              PRODUCTS
-            </h3>
+            <h3>PRODUCTS</h3>
 
             <div className="footer-red-line"></div>
 
@@ -630,11 +611,11 @@ const Home = () => {
 
           <div className="footer-column footer-contact">
 
-            <h3>
-              CONTACT US
-            </h3>
+            <h3>CONTACT US</h3>
 
             <div className="footer-red-line"></div>
+
+            {/* NEW YELAHANKA ADDRESS */}
 
             <div className="footer-contact-item">
 
@@ -643,16 +624,29 @@ const Home = () => {
               </span>
 
               <p>
-                No.5/4, 3rd Floor,
+                Shed NO.4, Shop 3,
                 <br />
-                4th Cross, Beside Vinayaka School,
+                Beside Gentech Crop Solutions,
                 <br />
-                Cubbonpet, Bengaluru,
+                Yelahanka Division Office Road,
                 <br />
-                Karnataka - 560002
+                Yelahanka New Town, Bengaluru,
+                <br />
+                Karnataka - 560064
               </p>
 
             </div>
+
+            {/* GOOGLE MAPS LOCATION */}
+
+            <Link
+              href={locationUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-read-more"
+            >
+              View Location on Google Maps →
+            </Link>
 
             <div className="footer-contact-item">
 
@@ -693,9 +687,7 @@ const Home = () => {
               Privacy Policy
             </Link>
 
-            <span>
-              |
-            </span>
+            <span>|</span>
 
             <Link href="/terms">
               Terms & Conditions

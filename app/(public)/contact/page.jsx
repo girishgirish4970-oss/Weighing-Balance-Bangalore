@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from "react";
@@ -139,12 +140,13 @@ ${formData.message}
   };
 
   /* =====================================================
-     NEW CUBBONPET LOCATION
+     NEW YELAHANKA LOCATION
   ===================================================== */
 
-  const mapQuery = encodeURIComponent(
-    "Weighing Balance Bangalore, No.5/4, 3rd Floor, 4th Cross, Beside Vinayaka School, Cubbonpet, Bengaluru, Karnataka 560002"
-  );
+  const newAddress =
+    "Shed NO.4, Shop 3, Beside Gentech Crop Solutions, Yelahanka Division Office Road, Yelahanka New Town, Bengaluru, Karnataka 560064, India";
+
+  const mapQuery = encodeURIComponent(newAddress);
 
   const mapUrl = `https://www.google.com/maps?q=${mapQuery}&output=embed`;
 
@@ -250,13 +252,15 @@ ${formData.message}
               </h4>
 
               <p>
-                No.5/4, 3rd Floor,
+                Shed NO.4, Shop 3,
                 <br />
-                4th Cross, Beside Vinayaka School,
+                Beside Gentech Crop Solutions,
                 <br />
-                Cubbonpet, Bengaluru,
+                Yelahanka Division Office Road,
                 <br />
-                Karnataka - 560002
+                Yelahanka New Town, Bengaluru,
+                <br />
+                Karnataka - 560064
               </p>
             </div>
 
@@ -575,7 +579,7 @@ ${formData.message}
             <div className="map-box">
 
               <iframe
-                title="Weighing Balance Bangalore - Cubbonpet Bengaluru"
+                title="Weighing Balance Bangalore - Yelahanka Bengaluru"
                 src={mapUrl}
                 allowFullScreen
                 loading="lazy"
@@ -632,13 +636,15 @@ ${formData.message}
                   </span>
 
                   <p>
-                    No.5/4, 3rd Floor,
+                    Shed NO.4, Shop 3,
                     <br />
-                    4th Cross, Beside Vinayaka School,
+                    Beside Gentech Crop Solutions,
                     <br />
-                    Cubbonpet, Bengaluru,
+                    Yelahanka Division Office Road,
                     <br />
-                    Karnataka - 560002
+                    Yelahanka New Town, Bengaluru,
+                    <br />
+                    Karnataka - 560064
                   </p>
 
                 </div>
